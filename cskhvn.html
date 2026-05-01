@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VNPOST Landing Page</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+/* HEADER */
+.header{
+    background:#003366;
+    padding:15px 20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.header img{
+    height:55px;
+}
+
+.header-title{
+    color:#fff;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* BANNER */
+.banner img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+/* MAIN */
+.main{
+    text-align:center;
+    padding:40px 20px;
+    background:#fff;
+}
+
+.main h1{
+    color:#003366;
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.main p{
+    color:#333;
+    font-size:16px;
+    line-height:1.6;
+}
+
+.highlight{
+    color:#FF9B1F;
+    font-weight:bold;
+}
+
+/* BUTTON LIVE CHAT */
+.chat-btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 28px;
+    background:#FF9B1F;
+    color:#fff;
+    font-size:16px;
+    font-weight:bold;
+    border-radius:6px;
+    text-decoration:none;
+    cursor:pointer;
+}
+
+.chat-btn:hover{
+    background:#e6891a;
+}
+
+/* FOOTER */
+.footer{
+    background:#003366;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+
+    <!-- ⚠️ THAY LINK LOGO Ở ĐÂY (nên upload lên LadiPage để chắc chắn hiện) -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Vietnam_Post_logo.svg" alt="VNPOST Logo">
+
+    <div class="header-title">BƯU ĐIỆN VIỆT NAM - VNPOST</div>
+</div>
+
+<!-- BANNER -->
+<div class="banner">
+    <!-- ⚠️ THAY BANNER CỦA BẠN Ở ĐÂY -->
+    <img src="https://via.placeholder.com/1600x500?text=VNPOST+Banner" alt="Banner">
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <h1>TRUNG TÂM HỖ TRỢ TRỰC TUYẾN ĐĂNG KÝ HỒ SƠ</h1>
+
+    <p>
+        <span class="highlight">Bộ phận trung tâm pháp lý 24/7</span>
+        hỗ trợ xử lý thông tin hồ sơ đăng ký chạy giao hàng toàn quốc,
+        trực thuộc tổng công ty bưu điện Việt Nam - VNPOST.
+    </p>
+
+    <!-- LIVE CHAT BUTTON -->
+    <a class="chat-btn" onclick="openChat()">Mở Chat Trực Tuyến</a>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 VNPOST - All rights reserved
+</div>
+
+<!-- SIMPLE CHAT MOCK -->
+<script>
+function openChat(){
+    alert("Mở khung Live Chat (bạn có thể thay bằng Tawk.to hoặc Ladipage Chat Widget)");
+}
+</script>
+
+</body>
+</html>
